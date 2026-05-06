@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+outputs/*.pt
+weights/*.pt
+outputs/train/
+outputs/eval*/
+.DS_Store
+Thumbs.db

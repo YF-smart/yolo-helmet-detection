@@ -1,0 +1,9 @@
+path: E:\project_data\Safety-Helmet-Wearing-Dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 3
+names:
+  0: helmet
+  1: vest
+  2: head
